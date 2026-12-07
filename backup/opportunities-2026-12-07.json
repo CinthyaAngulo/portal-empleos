@@ -1,0 +1,355 @@
+{
+  "exported_at": "2026-12-07",
+  "source": "portal-empleos/index.html@e6293b7",
+  "count": 17,
+  "localStorage_key": "postulado",
+  "opportunities": [
+    {
+      "id": "venzo",
+      "co": "Venzo (MFVENZO CORP SAS)",
+      "t": "Asistente de Gerencia General y Marketing",
+      "st": "verificar",
+      "stx": "Solo en la bolsa USFQ · publicada 10 nov",
+      "facts": [
+        "Part-time",
+        "Híbrida",
+        "$500",
+        "Cumbayá / Valle de los Chillos"
+      ],
+      "tags": [
+        "flex",
+        "pago"
+      ],
+      "d": "Hamburguesería a la parrilla con dos locales y fuerte presencia en Instagram. Mitad apoyo a gerencia general, mitad marketing.",
+      "w": "Es la única que dice part-time y paga bien. Su contenido audiovisual de comida es justo lo que una marca así necesita.",
+      "how": [
+        {
+          "l": "WhatsApp / teléfono",
+          "v": "096 795 3020"
+        },
+        {
+          "l": "Instagram",
+          "v": "@venzo.fire",
+          "u": "https://www.instagram.com/venzo.fire/"
+        },
+        {
+          "l": "Web",
+          "v": "venzofire.com",
+          "u": "https://venzofire.com"
+        }
+      ],
+      "tip": "Escribir por WhatsApp, mencionar la vacante y pedir el correo de gerencia para enviar CV y reel."
+    },
+    {
+      "id": "gev",
+      "co": "Grupo Empresarial Villacis (GEV)",
+      "t": "Prácticas Creador de Contenido Multimedia",
+      "st": "abierta",
+      "stx": "Evaluando solicitudes · hace 1 semana",
+      "facts": [
+        "Prácticas",
+        "Presencial Quito",
+        "Horas flexibles",
+        "19 postulantes"
+      ],
+      "tags": [
+        "flex",
+        "pasantia"
+      ],
+      "d": "Crear, editar y publicar contenido para redes y web: guiones, producción audiovisual, cámaras, luces, estabilizador, Premiere y After Effects. Inglés intermedio.",
+      "w": "Es exactamente lo que ella hace, y ofrecen flexibilidad para cumplir las horas de la universidad.",
+      "go": "https://www.linkedin.com/jobs/view/4495537939/",
+      "goL": "Aplicar en LinkedIn",
+      "how": [
+        {
+          "l": "Segunda publicación",
+          "v": "Creador de contenido",
+          "u": "https://www.linkedin.com/jobs/view/4493852548/"
+        }
+      ],
+      "tip": "Solicitud sencilla. Preguntar si la práctica es remunerada."
+    },
+    {
+      "id": "marathon",
+      "co": "Marathon Sports",
+      "t": "Pasantía Marketing Digital / Sport Marketing",
+      "st": "verificar",
+      "stx": "Proceso de marketing cerrado el 4 dic · postulación espontánea",
+      "facts": [
+        "Pasantía",
+        "Quito",
+        "Retail deportivo"
+      ],
+      "tags": [
+        "pasantia"
+      ],
+      "d": "Marathon abre pasantías de marketing y sport marketing (redes, contenido, campañas) varias veces al año y recibe CV por correo.",
+      "w": "Marca grande con mucho contenido deportivo. El CV queda para la próxima pasantía aunque esta ya haya cerrado.",
+      "how": [
+        {
+          "l": "Talento Humano",
+          "v": "sandy.najera@ec.marathon-sports.com"
+        },
+        {
+          "l": "Talento Humano",
+          "v": "gladys.rojas@ec.marathon-sports.com"
+        }
+      ],
+      "tip": "Enviar a ambos correos con el asunto: Postulación – Pasantía Marketing / Contenido Audiovisual (medio tiempo). Seguir a Sandy Nájera en LinkedIn."
+    },
+    {
+      "id": "siigo",
+      "co": "Siigo del Ecuador",
+      "t": "Social Media Intern",
+      "st": "abierta",
+      "stx": "Publicada hace 6 días",
+      "facts": [
+        "Pasantía",
+        "100% remoto",
+        "Redes sociales"
+      ],
+      "tags": [
+        "remoto",
+        "pasantia",
+        "flex"
+      ],
+      "d": "Pasantía de redes sociales para una empresa de software contable. La oficina está en Guayaquil pero el trabajo es remoto.",
+      "w": "Al ser remota es la más fácil de combinar con clases.",
+      "go": "https://ec.computrabajo.com/trabajo-de-marketing-medio-tiempo-en-pichincha",
+      "goL": "Ver en Computrabajo",
+      "tip": "Buscar \"Social Media Intern\" en la lista."
+    },
+    {
+      "id": "kevajust",
+      "co": "KEVAJUST SMILE SAS",
+      "t": "Gestor de marketing digital",
+      "st": "abierta",
+      "stx": "Publicada hace 3 días",
+      "facts": [
+        "Presencial y remoto",
+        "Quito"
+      ],
+      "tags": [
+        "remoto"
+      ],
+      "d": "Gestión de marketing digital para la empresa. El anuncio no detalla horario.",
+      "w": "Modalidad mixta. Hay que confirmar si aceptan medio tiempo.",
+      "go": "https://ec.computrabajo.com/trabajo-de-audiovisual-en-pichincha",
+      "goL": "Ver en Computrabajo"
+    },
+    {
+      "id": "pumapucara",
+      "co": "PUMAPUCARA S.A.",
+      "t": "Coordinador(a) Digital Junior / Operaciones Digitales e IA",
+      "st": "abierta",
+      "stx": "Publicada hace 1 día",
+      "facts": [
+        "$700 + comisiones",
+        "Quito"
+      ],
+      "tags": [
+        "pago"
+      ],
+      "d": "Rol junior de coordinación de operaciones digitales y herramientas de IA, según el título del anuncio.",
+      "w": "La más reciente y la mejor pagada de las junior. Confirmar el horario.",
+      "go": "https://ec.computrabajo.com/trabajo-de-marketing-medio-tiempo-en-pichincha",
+      "goL": "Ver en Computrabajo"
+    },
+    {
+      "id": "tase",
+      "co": "Fundación TASE",
+      "t": "Pasante de Comunicación",
+      "st": "abierta",
+      "stx": "Publicada hace 2 días",
+      "facts": [
+        "Pasantía",
+        "Presencial Quito",
+        "Solicitud sencilla"
+      ],
+      "tags": [
+        "pasantia"
+      ],
+      "d": "Pasantía de comunicación en una fundación. 4 exalumnos de la USFQ trabajan ahí.",
+      "w": "Nueva y fácil de aplicar. Producción de contenido para causas sociales.",
+      "go": "https://www.linkedin.com/jobs/search/?keywords=Pasante%20Comunicaci%C3%B3n%20Fundaci%C3%B3n%20TASE&location=Quito%2C%20Pichincha%2C%20Ecuador",
+      "goL": "Buscar en LinkedIn"
+    },
+    {
+      "id": "voyagers",
+      "co": "Voyagers Travel Company",
+      "t": "Online Marketing Coordinator",
+      "st": "abierta",
+      "stx": "Publicada el 6 dic",
+      "facts": [
+        "Presencial Quito",
+        "Turismo",
+        "Solicitud sencilla"
+      ],
+      "tags": [],
+      "d": "Coordinación de marketing online para una empresa de viajes y turismo.",
+      "w": "El turismo vive de foto y video. Recién publicada: conviene aplicar primero.",
+      "go": "https://www.linkedin.com/jobs/search/?keywords=Online%20Marketing%20Coordinator%20Voyagers&location=Quito%2C%20Pichincha%2C%20Ecuador",
+      "goL": "Buscar en LinkedIn"
+    },
+    {
+      "id": "uide",
+      "co": "Universidad Internacional del Ecuador",
+      "t": "Community Manager",
+      "st": "abierta",
+      "stx": "Publicada hace 3 días",
+      "facts": [
+        "Presencial Quito",
+        "Universidad"
+      ],
+      "tags": [],
+      "d": "Manejo de redes institucionales de la UIDE.",
+      "w": "Su año en el marketing de la UDLA es experiencia directa para esto.",
+      "go": "https://www.linkedin.com/jobs/search/?keywords=Community%20Manager%20Universidad%20Internacional%20del%20Ecuador&location=Quito%2C%20Pichincha%2C%20Ecuador",
+      "goL": "Buscar en LinkedIn"
+    },
+    {
+      "id": "sicon",
+      "co": "Sicon",
+      "t": "Pasante Marketing y Publicidad",
+      "st": "abierta",
+      "stx": "Publicada hace 1 semana",
+      "facts": [
+        "Pasantía",
+        "Quito"
+      ],
+      "tags": [
+        "pasantia"
+      ],
+      "d": "Pasantía de marketing y publicidad.",
+      "w": "Pasantía, así que es probable que tenga horario flexible.",
+      "go": "https://www.linkedin.com/jobs/search/?keywords=Pasante%20Marketing%20y%20Publicidad%20Sicon&location=Quito%2C%20Pichincha%2C%20Ecuador",
+      "goL": "Buscar en LinkedIn"
+    },
+    {
+      "id": "deinsa",
+      "co": "DEINSA GLOBAL",
+      "t": "Pasantía Laboral / Media and Design",
+      "st": "abierta",
+      "stx": "Publicada hace 2 semanas",
+      "facts": [
+        "Pasantía",
+        "Remoto",
+        "Jornada completa"
+      ],
+      "tags": [
+        "remoto",
+        "pasantia"
+      ],
+      "d": "Programa de pasantías en su agencia interna La Plaza Digital: campañas, diseño, contenido y edición y producción audiovisual.",
+      "w": "Piden edición y producción audiovisual. Figura como jornada completa, pero al ser remota se puede negociar.",
+      "go": "https://www.linkedin.com/jobs/view/4494708879/",
+      "goL": "Aplicar en LinkedIn",
+      "tip": "Emilia Torres Black, Project Manager del programa, es exalumna de la USFQ."
+    },
+    {
+      "id": "opal",
+      "co": "Opal Group",
+      "t": "Marketing Lead Market Research Assistant",
+      "st": "abierta",
+      "stx": "Publicada hace 4 días",
+      "facts": [
+        "Remoto",
+        "Inglés"
+      ],
+      "tags": [
+        "remoto"
+      ],
+      "d": "Asistente de investigación para marketing, remoto.",
+      "w": "Remoto. Menos audiovisual y más de investigación.",
+      "go": "https://www.linkedin.com/jobs/search/?keywords=Marketing%20Lead%20Market%20Research%20Assistant%20Opal%20Group&location=Quito%2C%20Pichincha%2C%20Ecuador",
+      "goL": "Buscar en LinkedIn"
+    },
+    {
+      "id": "hrv",
+      "co": "HRVCIALTDA",
+      "t": "Community Manager",
+      "st": "abierta",
+      "stx": "Publicada hace 3 días",
+      "facts": [
+        "Quito / Sangolquí"
+      ],
+      "tags": [],
+      "d": "Community manager. Hay dos publicaciones, en Quito y en Sangolquí.",
+      "w": "Confirmar sector y horario.",
+      "go": "https://www.linkedin.com/jobs/search/?keywords=Community%20Manager%20HRVCIALTDA&location=Quito%2C%20Pichincha%2C%20Ecuador",
+      "goL": "Buscar en LinkedIn"
+    },
+    {
+      "id": "itesut",
+      "co": "ITESUT",
+      "t": "Creador de contenidos",
+      "st": "verificar",
+      "stx": "Publicada 19 nov",
+      "facts": [
+        "$650",
+        "Quito"
+      ],
+      "tags": [
+        "pago"
+      ],
+      "d": "Creación de contenido para un instituto tecnológico.",
+      "w": "Una de las pocas que publica el sueldo.",
+      "go": "https://ec.computrabajo.com/trabajo-de-creador-de-contenido-en-pichincha",
+      "goL": "Ver en Computrabajo"
+    },
+    {
+      "id": "ecomove",
+      "co": "ECOMOVE S.A.",
+      "t": "Asistente de Marketing",
+      "st": "verificar",
+      "stx": "Hace más de 30 días",
+      "facts": [
+        "Medio tiempo",
+        "Quito"
+      ],
+      "tags": [
+        "flex"
+      ],
+      "d": "Asistente de marketing, publicada como medio tiempo.",
+      "w": "Medio tiempo explícito, pero es antigua: puede estar cerrada.",
+      "go": "https://ec.computrabajo.com/trabajo-de-marketing-medio-tiempo-en-pichincha",
+      "goL": "Ver en Computrabajo"
+    },
+    {
+      "id": "tiempex",
+      "co": "TIEMPEX S.A.S",
+      "t": "Creador/a de contenido digital",
+      "st": "verificar",
+      "stx": "Hace más de 15 días",
+      "facts": [
+        "Presencial Quito"
+      ],
+      "tags": [],
+      "d": "Creación de contenido digital.",
+      "w": "Encaja con su perfil. Verificar si sigue abierta.",
+      "go": "https://www.multitrabajos.com/empleos-busqueda-creador-de-contenido.html",
+      "goL": "Ver en Multitrabajos"
+    },
+    {
+      "id": "spin",
+      "co": "Spin Tennis App (Londres)",
+      "t": "Digital Marketing Manager",
+      "st": "cerrada",
+      "stx": "Cerrada en LinkedIn · sigue en la bolsa USFQ",
+      "facts": [
+        "Remoto",
+        "Jornada completa",
+        "$1.500–2.000"
+      ],
+      "tags": [
+        "remoto",
+        "pago"
+      ],
+      "d": "Startup británica de tenis y pádel con equipo en Quito. Campañas, redes, email, SEO e IA, trabajando con los cofundadores. Piden inglés excelente y jugar tenis o pádel.",
+      "w": "Buen sueldo y remoto, pero es de tiempo completo y ya no recibe solicitudes en LinkedIn.",
+      "go": "https://www.linkedin.com/jobs/view/4485874100/",
+      "goL": "Ver la oferta",
+      "tip": "Escribir en inglés a Mathew Velez (Junior PM en Spin, exalumno de la USFQ) para preguntar si aún hay espacio."
+    }
+  ]
+}
